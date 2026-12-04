@@ -1,0 +1,9 @@
+index.html
+privacy.html
+terms.html
+cookie-policy.html
+shipping.html
+returns.html
+refund-policy.html
+contact.html
+about.html

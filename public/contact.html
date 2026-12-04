@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us | Thread &amp; Co.</title>
+  <meta name="description" content="Contact Thread & Co. for order, shipping, return, or general support questions.">
+  <style>
+    body { max-width: 850px; margin: 0 auto; padding: 32px 20px; color: #24231f; font-family: Arial, sans-serif; line-height: 1.7; }
+    a { color: #4f5839; }
+    nav a { margin-right: 16px; }
+    label, input, textarea { display: block; width: 100%; }
+    input, textarea { margin: 6px 0 18px; padding: 12px; border: 1px solid #bbb; font: inherit; }
+    button { padding: 12px 18px; border: 0; color: #fff; background: #4f5839; font: inherit; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+  </nav>
+
+  <main>
+    <h1>Contact Us</h1>
+    <p>We aim to respond within two business days.</p>
+
+    <p><strong>Email:</strong> <a href="mailto:support@example.com">support@example.com</a></p>
+    <p><strong>Orders:</strong> <a href="mailto:orders@example.com">orders@example.com</a></p>
+    <p><strong>Business address:</strong><br>
+      Your Street Address<br>
+      City, State, ZIP Code<br>
+      Country
+    </p>
+
+    <h2>Send a message</h2>
+    <form action="#" method="post">
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" autocomplete="name" required>
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" autocomplete="email" required>
+
+      <label for="order">Order number, if applicable</label>
+      <input id="order" name="order" type="text">
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="6" required></textarea>
+
+      <button type="submit">Send message</button>
+    </form>
+  </main>
+</body>
+</html>
